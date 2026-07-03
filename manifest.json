@@ -1,0 +1,312 @@
+{
+  "version": "1.0.0",
+  "minecraft_version": "1.20.1",
+  "forge_version": "47.4.13",
+  "files": [
+    {
+      "path": "mods/Elite X Quality Guns Forge v4.2 - 1.20.1.jar",
+      "sha256": "f2ff91247e94d05825d13b12f197aa7f1a2e6b1dee82247c3fcc87ce4ca5bf27",
+      "size": 52977435
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1 (1).jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "size": 1320675
+    },
+    {
+      "path": "mods/Essential_1-3-10-6_forge_1-20-1.jar",
+      "sha256": "3e590c1ac671efd6e6408089cad9acec490133d310a1e7ecb7a441e1cf8c8bc1",
+      "size": 51126319
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "size": 123034
+    },
+    {
+      "path": "mods/gonebutnotforgotten-2.0.2-forge-1.20.1.jar",
+      "sha256": "0e8225d0ee4a752303dfefafcd52b793389ba20844d0ac388dc0852e7b016e2e",
+      "size": 48623562
+    },
+    {
+      "path": "mods/just.jar",
+      "sha256": "bde8f2c5bff857008d41791ce3887f8a12a49d6e87dc8e5d609c29e89785a25a",
+      "size": 588507
+    },
+    {
+      "path": "mods/ParCool-1.20.1-3.4.3.3.jar",
+      "sha256": "2ddef8752b5a1428035b95f29e62c81e33b80d37851681e1b928d8a01615c6e7",
+      "size": 1154052
+    },
+    {
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "size": 181437
+    },
+    {
+      "path": "mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+      "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da",
+      "size": 568608
+    },
+    {
+      "path": "mods/tacz-1.20.1-1.1.7-hotfix2.jar",
+      "sha256": "fc5f1dab09afd5399604db0f60845d41d46cf015c158cbc12e7ef716cf6bdb46",
+      "size": 52426062
+    },
+    {
+      "path": "mods/TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+      "sha256": "219fbe5bf8d862dc7b524ca5a0151f66bba4d53a01010858e136a9e8c4d55d4f",
+      "size": 517225
+    },
+    {
+      "path": "mods/Veinminer-2.0.7.jar",
+      "sha256": "3c6e7ce375e3fbb5f61bd946444ac8be2418fdc6bcaea5209ff379d3f61612c7",
+      "size": 113173
+    },
+    {
+      "path": "config/alexscaves-client.toml",
+      "sha256": "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758",
+      "size": 1900
+    },
+    {
+      "path": "config/alexscaves-general.toml",
+      "sha256": "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed",
+      "size": 6084
+    },
+    {
+      "path": "config/citadel-common.toml",
+      "sha256": "3fcd8013137a86c00953d4be1e56945b84b87594be722bbf3b3be8d752e2577f",
+      "size": 648
+    },
+    {
+      "path": "config/create-client.toml",
+      "sha256": "7c40bc004ba478b13d0c99c2b644e50cf3a1d2d60d9b40df15822da8d8ad710c",
+      "size": 4397
+    },
+    {
+      "path": "config/create-common.toml",
+      "sha256": "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296",
+      "size": 157
+    },
+    {
+      "path": "config/createpropulsion-client.toml",
+      "sha256": "f3c2abbead42f7fc9eb667b505f1a17a4ada0cffb11a9840e13554d28e0cc6ce",
+      "size": 246
+    },
+    {
+      "path": "config/createtweakedcontrollers-client.toml",
+      "sha256": "f51468a56c7bef97db59c1169054404cdaf178fb5d25c8e3f1883e6bd756107c",
+      "size": 1116
+    },
+    {
+      "path": "config/embeddium-fingerprint.json",
+      "sha256": "70f5c6ab50df20cbcc2fcc99eda5a93e87bcf70cd55a15e0790d3c3ca98e80b4",
+      "size": 427
+    },
+    {
+      "path": "config/embeddium-mixins.properties",
+      "sha256": "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619",
+      "size": 269
+    },
+    {
+      "path": "config/embeddium-options.json",
+      "sha256": "6951b03595a2836cc3b758643573de8683ebd3f3f54218d806fd09f8c74bc79f",
+      "size": 845
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "sha256": "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6",
+      "size": 1516
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "sha256": "0c767e68a9702d1141ce8e0f5940c06c4a9ef5a06508e81b0f37ac011a765ed7",
+      "size": 622
+    },
+    {
+      "path": "config/fml.toml",
+      "sha256": "eb6e8b8eda9682889a83d55262ef96cf37153d58fe7f0fa5d5cb1da5d9f7dd9b",
+      "size": 1147
+    },
+    {
+      "path": "config/forge-client.toml",
+      "sha256": "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc",
+      "size": 1628
+    },
+    {
+      "path": "config/hbm-common.toml",
+      "sha256": "a2870394badfc8ff2b1f81e6edc938123d0ad73e7f3b447302db8fe495d28a7d",
+      "size": 466
+    },
+    {
+      "path": "config/orbital_railgun-client.toml",
+      "sha256": "d642a6e05e58b1bffc5a12617242292a370aa2d4afcc7c9016431a07abccc039",
+      "size": 734
+    },
+    {
+      "path": "config/orbital_railgun-common.toml",
+      "sha256": "3c606bf91f0293f49ac37fc6ba97d0e6031635fc5ac3091dd9e0d3b7a13a2fe2",
+      "size": 1969
+    },
+    {
+      "path": "config/parcool-client.toml",
+      "sha256": "b7dd143a8d63e440a7edc15e8b3544aabd54a273bc024ee8e23bec7f57ddf6bc",
+      "size": 9187
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "sha256": "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8",
+      "size": 619
+    },
+    {
+      "path": "config/sodium-extra-options.json",
+      "sha256": "fcbbbe7b2ec653da17b80dd0075afe1a57418560067d8936232d06b6dd998783",
+      "size": 1461
+    },
+    {
+      "path": "config/sodium-extra.properties",
+      "sha256": "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70",
+      "size": 360
+    },
+    {
+      "path": "config/tacz-client.toml",
+      "sha256": "b90697503af40c8323e045cf8c299c59fa6250de31583218840e06680c7d7ea3",
+      "size": 2482
+    },
+    {
+      "path": "config/tacz-common.toml",
+      "sha256": "2c5645c6cb879b8f1917d4473c5b6c26fc57cc814d408703c9ac774f3b523958",
+      "size": 2172
+    },
+    {
+      "path": "config/treechop-client.toml",
+      "sha256": "ae1995c3bac2a03f767a2c8da6af75364f8a0fc8de6bd82334d05191d97bdc79",
+      "size": 1625
+    },
+    {
+      "path": "config/treechop-common.toml",
+      "sha256": "5498eb053d4aa284fe6e59c7b3178db95fcf1e7021fa184a4719e66a2d616483",
+      "size": 8869
+    },
+    {
+      "path": "config/alexscaves_biome_generation/abyssal_chasm.json",
+      "sha256": "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9",
+      "size": 272
+    },
+    {
+      "path": "config/alexscaves_biome_generation/candy_cavity.json",
+      "sha256": "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364",
+      "size": 227
+    },
+    {
+      "path": "config/alexscaves_biome_generation/forlorn_hollows.json",
+      "sha256": "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7",
+      "size": 226
+    },
+    {
+      "path": "config/alexscaves_biome_generation/magnetic_caves.json",
+      "sha256": "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779",
+      "size": 226
+    },
+    {
+      "path": "config/alexscaves_biome_generation/primordial_caves.json",
+      "sha256": "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d",
+      "size": 227
+    },
+    {
+      "path": "config/alexscaves_biome_generation/toxic_caves.json",
+      "sha256": "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43",
+      "size": 226
+    },
+    {
+      "path": "config/gamepad_profiles/gamepad_profile_0",
+      "sha256": "127e0996fd99f4f6c87a23af1300db3464dd9be314cad4026cc4bdfe8a8b39bc",
+      "size": 166
+    },
+    {
+      "path": "config/hbmConfig/_hbmRadResist.json",
+      "sha256": "fee29e14cea81afaf89be35f28ef94b5571cf359d720a8db5a04b563f8cc6065",
+      "size": 2016
+    },
+    {
+      "path": "config/justparry/itempropreties.txt",
+      "sha256": "a73591616c3ed02b3a65c4335f8dcb2d8afa70e21a558fa94b19f6562551ca21",
+      "size": 283
+    },
+    {
+      "path": "config/justparry/justparry item proprieties.toml",
+      "sha256": "4aba31f91556264a0ee63e1ae7f1e7515e004f417d929e461f395c85dd6b76a2",
+      "size": 543
+    },
+    {
+      "path": "config/justparry/justparry_server.toml",
+      "sha256": "782b267c5097aff0cc1a10aabafbc269963d774f40e42795165ac30e67ab7882",
+      "size": 3862
+    },
+    {
+      "path": "config/skinrestorer/config.json",
+      "sha256": "c2a6f0aa2cd759cb28567101112317106ad89a850291d1b91021d22a52fea062",
+      "size": 661
+    },
+    {
+      "path": "config/valkyrienskies/valkyrienskies-client.toml",
+      "sha256": "f140715874c1be1be48cf693c1a81b80dc92efc92ed55d9f5c2be8aa9aabd5dc",
+      "size": 634
+    },
+    {
+      "path": "config/valkyrienskies/valkyrienskies-common.toml",
+      "sha256": "5ca055e1b8c770dbe0f9fe33c7e9ad0ed7571461454fb3e0584e8dbb1b9737c6",
+      "size": 194
+    },
+    {
+      "path": "config/valkyrienskies/vs_client.json",
+      "sha256": "cf01bce7e3e7e4e2b132b2864a526ee301269c35eca44a690cf7f9f54760ead4",
+      "size": 278
+    },
+    {
+      "path": "config/valkyrienskies/vs_common.json",
+      "sha256": "80b0161bbd450eb2e8c64fcd3e643694c052bf43e9e79a985fb639b7a4782466",
+      "size": 107
+    },
+    {
+      "path": "config/valkyrienskies/vs_core_server.json",
+      "sha256": "4cce977a70bc4b21f61cd1c81e802971ac0d016e991574d41867222665b78455",
+      "size": 591
+    },
+    {
+      "path": "config/valkyrienskies/vs_server.json",
+      "sha256": "567869856d279d14fc3b01f1382fa6165ac9b4508d53dacd72d4b9cbb9ee0059",
+      "size": 946
+    },
+    {
+      "path": "config/valkyrienskies/schemas/vs_client.schema.json",
+      "sha256": "48356047aa354b0e9aca95954700dbf09530fa0e1a147a10d29fc4ca96c353c0",
+      "size": 1297
+    },
+    {
+      "path": "config/valkyrienskies/schemas/vs_common.schema.json",
+      "sha256": "6d80484f70f383c02f4c8318d54056767c9a3fe0a22e3fa03ff1f30370a2ce95",
+      "size": 606
+    },
+    {
+      "path": "config/valkyrienskies/schemas/vs_core_server.schema.json",
+      "sha256": "469995a2897fdb65b825f4eb6cd550f35d3ba28c9a796dd91de0a7f8d436fb48",
+      "size": 3648
+    },
+    {
+      "path": "config/valkyrienskies/schemas/vs_server.schema.json",
+      "sha256": "044a31139f6ad6e09d4f3a200975040ef74748b893c0c328d2aae2c428931297",
+      "size": 5405
+    },
+    {
+      "path": "config/justparry/justparry_client/ justparry misc.toml",
+      "sha256": "f0343ec89239af5ccb82cebcdb6c328b4f64719a5ba17213e315f2f82ea2eacc",
+      "size": 779
+    },
+    {
+      "path": "config/justparry/justparry_client/parry first person animation.toml",
+      "sha256": "8065359496a6bad9e70649edcee1ac77cfcbd7ca818352d1562d859b16191782",
+      "size": 629
+    }
+  ]
+}

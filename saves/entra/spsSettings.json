@@ -1,0 +1,12 @@
+{
+  "gameType": "SURVIVAL",
+  "difficulty": "HARD",
+  "difficultyLocked": false,
+  "cheats": true,
+  "invited": [
+    "c2436c85-b485-46df-bdea-b2f4f2752bf5",
+    "c9af4c78-86e2-4305-a056-a426e38f9f1a"
+  ],
+  "shareResourcePack": false,
+  "oppedPlayers": []
+}

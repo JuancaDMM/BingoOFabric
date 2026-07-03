@@ -1,0 +1,28 @@
+{
+  "gonebutnotforgotten:dimesnions": {
+    "criteria": {
+      "dimesnions_0": "2026-03-15 16:49:12 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-03-15 16:39:02 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:cherry_grove": "2026-03-15 16:39:48 -0500",
+      "minecraft:plains": "2026-03-15 16:44:35 -0500"
+    },
+    "done": false
+  },
+  "parcool:grant_parcool_guide": {
+    "criteria": {
+      "tick": "2026-03-15 16:39:02 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}
